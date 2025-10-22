@@ -1,0 +1,190 @@
+{
+  "mappings": {
+    "properties": {
+      "id": {
+        "type": "long"
+      },
+      "title": {
+        "type": "text",
+        "analyzer": "standard",
+        "fields": {
+          "keyword": {
+            "type": "keyword",
+            "ignore_above": 256
+          },
+          "suggest": {
+            "type": "completion"
+          }
+        }
+      },
+      "content": {
+        "type": "text",
+        "analyzer": "standard",
+        "fields": {
+          "raw": {
+            "type": "keyword",
+            "ignore_above": 10000
+          }
+        }
+      },
+      "excerpt": {
+        "type": "text",
+        "analyzer": "standard"
+      },
+      "slug": {
+        "type": "keyword"
+      },
+      "post_type": {
+        "type": "keyword"
+      },
+      "post_status": {
+        "type": "keyword"
+      },
+      "author": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "long"
+          },
+          "username": {
+            "type": "keyword"
+          },
+          "display_name": {
+            "type": "text",
+            "analyzer": "standard"
+          }
+        }
+      },
+      "categories": {
+        "type": "nested",
+        "properties": {
+          "id": {
+            "type": "long"
+          },
+          "name": {
+            "type": "text",
+            "analyzer": "standard",
+            "fields": {
+              "keyword": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          },
+          "slug": {
+            "type": "keyword"
+          }
+        }
+      },
+      "tags": {
+        "type": "nested",
+        "properties": {
+          "id": {
+            "type": "long"
+          },
+          "name": {
+            "type": "text",
+            "analyzer": "standard",
+            "fields": {
+              "keyword": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          },
+          "slug": {
+            "type": "keyword"
+          }
+        }
+      },
+      "featured_image": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "keyword"
+          },
+          "alt_text": {
+            "type": "text",
+            "analyzer": "standard"
+          },
+          "caption": {
+            "type": "text",
+            "analyzer": "standard"
+          }
+        }
+      },
+      "meta": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "text",
+            "analyzer": "standard"
+          },
+          "description": {
+            "type": "text",
+            "analyzer": "standard"
+          },
+          "keywords": {
+            "type": "keyword"
+          }
+        }
+      },
+      "published_at": {
+        "type": "date",
+        "format": "yyyy-MM-dd HH:mm:ss||yyyy-MM-dd||epoch_millis"
+      },
+      "created_at": {
+        "type": "date",
+        "format": "yyyy-MM-dd HH:mm:ss||yyyy-MM-dd||epoch_millis"
+      },
+      "updated_at": {
+        "type": "date",
+        "format": "yyyy-MM-dd HH:mm:ss||yyyy-MM-dd||epoch_millis"
+      },
+      "view_count": {
+        "type": "long"
+      },
+      "comment_count": {
+        "type": "long"
+      },
+      "like_count": {
+        "type": "long"
+      },
+      "share_count": {
+        "type": "long"
+      },
+      "search_vector": {
+        "type": "text",
+        "analyzer": "standard"
+      },
+      "popularity_score": {
+        "type": "float"
+      },
+      "language": {
+        "type": "keyword"
+      },
+      "custom_fields": {
+        "type": "object",
+        "dynamic": true
+      }
+    }
+  },
+  "settings": {
+    "analysis": {
+      "analyzer": {
+        "cms_analyzer": {
+          "tokenizer": "standard",
+          "filter": [
+            "lowercase",
+            "stop",
+            "snowball",
+            "word_delimiter"
+          ]
+        }
+      }
+    },
+    "number_of_shards": 1,
+    "number_of_replicas": 0,
+    "refresh_interval": "5s"
+  }
+}

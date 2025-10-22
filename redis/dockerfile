@@ -1,0 +1,41 @@
+FROM ubuntu:22.04
+
+# Prevent interactive prompts during package installation
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Update and install Redis and dependencies
+RUN apt-get update && \
+    apt-get install -y \
+        redis-server \
+        curl \
+        gosu \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/*
+
+# Create redis user and group (if they don't exist)
+RUN groupadd -r redis 2>/dev/null || true && \
+    useradd -r -g redis redis 2>/dev/null || true
+
+# Create necessary directories
+RUN mkdir -p /data /var/log/redis /etc/redis && \
+    chown redis:redis /data /var/log/redis /etc/redis
+
+# Copy CMS optimized Redis configuration
+COPY redis.conf /etc/redis/redis.conf
+RUN chown redis:redis /etc/redis/redis.conf
+
+# Copy entrypoint script
+COPY docker-entrypoint.sh /usr/local/bin/
+RUN chmod +x /usr/local/bin/docker-entrypoint.sh
+
+# Switch to redis user
+USER redis
+
+# Set working directory
+WORKDIR /data
+
+# Expose Redis port
+EXPOSE 6379
+
+ENTRYPOINT ["docker-entrypoint.sh"]
+CMD ["redis-server", "/etc/redis/redis.conf"]

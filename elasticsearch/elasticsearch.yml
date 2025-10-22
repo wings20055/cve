@@ -1,0 +1,86 @@
+# Elasticsearch configuration optimized for faster startup
+
+# Cluster
+cluster.name: cms-cluster
+node.name: cms-node-1
+node.roles: [ master, data, ingest ]
+
+# Network
+network.host: 0.0.0.0
+http.port: 9200
+transport.port: 9300
+
+# Discovery
+discovery.type: single-node
+
+# Security (disabled for development)
+xpack.security.enabled: false
+xpack.security.enrollment.enabled: false
+xpack.security.http.ssl.enabled: false
+xpack.security.transport.ssl.enabled: false
+
+# Monitoring (disabled for faster startup)
+xpack.monitoring.collection.enabled: false
+
+# Machine Learning (disabled for faster startup)
+xpack.ml.enabled: false
+
+# Paths
+path.data: /usr/share/elasticsearch/data
+path.logs: /usr/share/elasticsearch/logs
+
+# Memory - optimized for faster startup
+bootstrap.memory_lock: false
+
+# Index settings for CMS content - optimized for development
+index.number_of_shards: 1
+index.number_of_replicas: 0
+index.refresh_interval: 30s
+index.max_result_window: 10000
+
+# Indexing settings - reduced for faster startup
+index.mapping.total_fields.limit: 1000
+index.mapping.depth.limit: 20
+index.mapping.nested_fields.limit: 50
+
+# Search settings
+search.max_buckets: 10000
+
+# Cluster settings - optimized for single node and faster startup
+cluster.routing.allocation.disk.threshold_enabled: false
+cluster.routing.allocation.enable: all
+
+# Thread pool settings - minimal for faster startup
+thread_pool:
+  write:
+    size: 1
+    queue_size: 200
+  search:
+    size: 2
+    queue_size: 1000
+
+# Circuit breaker settings - relaxed for development
+indices.breaker.total.limit: 95%
+indices.breaker.request.limit: 80%
+indices.breaker.fielddata.limit: 60%
+
+# Logging - minimal for faster startup
+logger.level: WARN
+logger.org.elasticsearch.discovery: ERROR
+
+# HTTP settings
+http.cors.enabled: true
+http.cors.allow-origin: "*"
+http.cors.allow-methods: OPTIONS, HEAD, GET, POST, PUT, DELETE
+http.cors.allow-headers: X-Requested-With,X-Auth-Token,Content-Type,Content-Length
+
+# Gateway settings - faster recovery
+gateway.recover_after_nodes: 1
+gateway.expected_nodes: 1
+
+# Action settings - disable destructive operations timeout
+action.destructive_requires_name: false
+
+# Indices settings for faster startup
+indices.recovery.max_bytes_per_sec: 100mb
+indices.store.throttle.max_bytes_per_sec: 100mb

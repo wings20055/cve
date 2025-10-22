@@ -1,0 +1,78 @@
+nginx/snippets/ssl-params.conf && \
+    echo "ssl_ciphers ECDHE-RSA-AES256-GCM-SHA512:DHE-RSA-AES256-GCM-SHA512:ECDHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-SHA384;" >> /etc/nginx/snippets/ssl-params.conf && \
+    echo "ssl_prefer_server_ciphers off;" >> /etc/nginx/snippets/ssl-params.conf && \
+    echo "ssl_session_timeout 10m;" >> /etc/nginx/snippets/ssl-params.conf && \
+    echo "ssl_session_cache shared:SSL:10m;" >> /etc/nginx/snippets/ssl-params.conf && \
+    echo "ssl_session_tickets off;" >> /etc/nginx/snippets/ssl-params.conf && \
+    echo "ssl_dhparam /etc/nginx/ssl/dhparam.pem;" >> /etc/nginx/snippets/ssl-params.conf && \
+    echo "ssl_stapling on;" >> /etc/nginx/snippets/ssl-params.conf && \
+    echo "ssl_stapling_verify on;" >> /etc/nginx/snippets/ssl-params.conf && \
+    echo "resolver 8.8.8.8 8.8.4.4 valid=300s;" >> /etc/nginx/snippets/ssl-params.conf && \
+    echo "resolver_timeout 5s;" >> /etc/nginx/snippets/ssl-params.conf && \
+    echo "ssl_buffer_size 8k;" >> /etc/nginx/snippets/ssl-params.conf; \
+fi
+
+# Create default security headers if it doesn't exist
+RUN if [ ! -f /etc/nginx/snippets/security-headers.conf ]; then \
+    echo "# Security headers for CMS" > /etc/nginx/snippets/security-headers.conf && \
+    echo "add_header X-Content-Type-Options nosniff always;" >> /etc/nginx/snippets/security-headers.conf && \
+    echo "add_header X-XSS-Protection \"1; mode=block\" always;" >> /etc/nginx/snippets/security-headers.conf && \
+    echo "add_header X-Frame-Options SAMEORIGIN always;" >> /etc/nginx/snippets/security-headers.conf && \
+    echo "add_header Content-Security-Policy \"default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.googleapis.com *.gstatic.com; style-src 'self' 'unsafe-inline' *.googleapis.com fonts.googleapis.com; font-src 'self' fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; media-src 'self'; object-src 'none'; frame-src 'self'; base-uri 'self'; form-action 'self';\" always;" >> /etc/nginx/snippets/security-headers.conf && \
+    echo "add_header Referrer-Policy \"strict-origin-when-cross-origin\" always;" >> /etc/nginx/snippets/security-headers.conf && \
+    echo "add_header Permissions-Policy \"camera=(), microphone=(), geolocation=(), interest-cohort=()\" always;" >> /etc/nginx/snippets/security-headers.conf && \
+    echo "server_tokens off;" >> /etc/nginx/snippets/security-headers.conf; \
+fi
+
+# Create default CMS site configuration if it doesn't exist
+RUN if [ ! -f /etc/nginx/sites-available/cms.conf ]; then \
+    echo "server {" > /etc/nginx/sites-available/cms.conf && \
+    echo "    listen 80 default_server;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    listen [::]:80 default_server;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    server_name _;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    root /var/www/html;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    index index.php index.html index.htm;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    include /etc/nginx/snippets/security-headers.conf;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    client_max_body_size 500M;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    client_body_timeout 60s;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    client_header_timeout 60s;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    location / {" >> /etc/nginx/sites-available/cms.conf && \
+    echo "        try_files \$uri \$uri/ /index.php?\$query_string;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    }" >> /etc/nginx/sites-available/cms.conf && \
+    echo "" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    location /health {" >> /etc/nginx/sites-available/cms.conf && \
+    echo "        access_log off;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "        return 200 \"cms-healthy\\n\";" >> /etc/nginx/sites-available/cms.conf && \
+    echo "        add_header Content-Type text/plain;" >> /etc/nginx/sites-available/cms.conf && \
+    echo "    }" >> /etc/nginx/sites-available/cms.conf && \
+    echo "}" >> /etc/nginx/sites-available/cms.conf; \
+fi
+
+# Enable the CMS site (use existing or default)
+RUN if [ -f /etc/nginx/sites-available/cms.conf ]; then \
+        ln -sf /etc/nginx/sites-available/cms.conf /etc/nginx/sites-enabled/cms.conf; \
+    elif [ -f /etc/nginx/sites-available/default.conf ]; then \
+        ln -sf /etc/nginx/sites-available/default.conf /etc/nginx/sites-enabled/default.conf; \
+    fi
+
+# Set proper permissions for CMS uploads
+RUN chown -R www-data:www-data /var/www/html /var/log/nginx
+RUN chmod -R 755 /var/www/html
+RUN chmod -R 775 /var/www/html/uploads /var/www/html/cache /var/www/html/media
+
+# Create nginx run directory
+RUN mkdir -p /var/run/nginx
+
+# Copy entrypoint script
+COPY docker-entrypoint.sh /usr/local/bin/
+RUN chmod +x /usr/local/bin/docker-entrypoint.sh
+
+# Expose HTTP and HTTPS ports
+EXPOSE 80 443
+
+ENTRYPOINT ["docker-entrypoint.sh"]
+CMD ["nginx", "-g", "daemon off;"]

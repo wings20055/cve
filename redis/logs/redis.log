@@ -1,0 +1,371 @@
+1:C 16 Sep 2025 22:17:00.746 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 16 Sep 2025 22:17:00.747 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 16 Sep 2025 22:17:00.747 # Configuration loaded
+1:M 16 Sep 2025 22:17:00.751 * Running mode=standalone, port=6379.
+1:M 16 Sep 2025 22:17:00.751 # Server initialized
+1:M 16 Sep 2025 22:17:00.751 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 16 Sep 2025 22:17:00.752 * Ready to accept connections
+1:C 19 Sep 2025 03:51:44.877 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 03:51:44.878 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 03:51:44.879 # Configuration loaded
+1:M 19 Sep 2025 03:51:44.883 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 03:51:44.883 # Server initialized
+1:M 19 Sep 2025 03:51:44.884 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 03:51:44.886 * Ready to accept connections
+1:C 19 Sep 2025 03:53:23.524 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 03:53:23.524 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 03:53:23.524 # Configuration loaded
+1:M 19 Sep 2025 03:53:23.530 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 03:53:23.530 # Server initialized
+1:M 19 Sep 2025 03:53:23.530 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 03:53:23.532 * Ready to accept connections
+1:C 19 Sep 2025 03:54:28.353 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 03:54:28.353 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 03:54:28.353 # Configuration loaded
+1:M 19 Sep 2025 03:54:28.356 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 03:54:28.356 # Server initialized
+1:M 19 Sep 2025 03:54:28.357 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 03:54:28.358 * Ready to accept connections
+1:C 19 Sep 2025 04:09:29.757 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 04:09:29.840 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 04:09:29.840 # Configuration loaded
+1:M 19 Sep 2025 04:09:29.842 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 04:09:29.843 # Server initialized
+1:M 19 Sep 2025 04:09:29.843 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 04:09:29.846 * Ready to accept connections
+1:C 19 Sep 2025 12:51:49.019 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 12:51:49.019 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 12:51:49.020 # Configuration loaded
+1:M 19 Sep 2025 12:51:49.024 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 12:51:49.024 # Server initialized
+1:M 19 Sep 2025 12:51:49.024 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 12:51:49.025 * Ready to accept connections
+1:C 19 Sep 2025 12:57:25.675 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 12:57:25.675 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 12:57:25.676 # Configuration loaded
+1:M 19 Sep 2025 12:57:25.677 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 12:57:25.678 # Server initialized
+1:M 19 Sep 2025 12:57:25.678 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 12:57:25.680 * Ready to accept connections
+1:C 19 Sep 2025 13:02:09.394 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 13:02:09.394 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 13:02:09.395 # Configuration loaded
+1:M 19 Sep 2025 13:02:09.397 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 13:02:09.397 # Server initialized
+1:M 19 Sep 2025 13:02:09.397 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 13:02:09.398 * Ready to accept connections
+1:C 19 Sep 2025 13:04:42.399 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 13:04:42.399 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 13:04:42.399 # Configuration loaded
+1:M 19 Sep 2025 13:04:42.401 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 13:04:42.401 # Server initialized
+1:M 19 Sep 2025 13:04:42.401 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 13:04:42.404 * Ready to accept connections
+1:C 19 Sep 2025 13:07:18.008 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 13:07:18.009 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 13:07:18.009 # Configuration loaded
+1:M 19 Sep 2025 13:07:18.012 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 13:07:18.012 # Server initialized
+1:M 19 Sep 2025 13:07:18.013 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 13:07:18.013 * Ready to accept connections
+1:C 19 Sep 2025 13:12:29.262 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 13:12:29.262 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 13:12:29.262 # Configuration loaded
+1:M 19 Sep 2025 13:12:29.263 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 13:12:29.264 # Server initialized
+1:M 19 Sep 2025 13:12:29.264 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 13:12:29.264 * Ready to accept connections
+1:C 19 Sep 2025 13:25:38.392 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 13:25:38.393 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 13:25:38.393 # Configuration loaded
+1:M 19 Sep 2025 13:25:38.396 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 13:25:38.396 # Server initialized
+1:M 19 Sep 2025 13:25:38.396 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 13:25:38.400 * Ready to accept connections
+1:C 19 Sep 2025 18:07:20.540 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 18:07:20.541 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 18:07:20.542 # Configuration loaded
+1:M 19 Sep 2025 18:07:20.543 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 18:07:20.544 # Server initialized
+1:M 19 Sep 2025 18:07:20.544 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 18:07:20.547 * Ready to accept connections
+1:C 19 Sep 2025 20:45:00.902 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 20:45:00.903 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 20:45:00.903 # Configuration loaded
+1:M 19 Sep 2025 20:45:00.911 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 20:45:00.912 # Server initialized
+1:M 19 Sep 2025 20:45:00.912 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 20:45:00.917 * Ready to accept connections
+1:C 19 Sep 2025 20:49:50.068 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 20:49:50.069 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 20:49:50.070 # Configuration loaded
+1:M 19 Sep 2025 20:49:50.076 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 20:49:50.076 # Server initialized
+1:M 19 Sep 2025 20:49:50.076 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 20:49:50.081 * Ready to accept connections
+1:C 19 Sep 2025 20:55:41.330 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 19 Sep 2025 20:55:41.330 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 19 Sep 2025 20:55:41.330 # Configuration loaded
+1:M 19 Sep 2025 20:55:41.335 * Running mode=standalone, port=6379.
+1:M 19 Sep 2025 20:55:41.335 # Server initialized
+1:M 19 Sep 2025 20:55:41.335 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 19 Sep 2025 20:55:41.336 * Ready to accept connections
+1:C 24 Sep 2025 03:49:09.844 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 03:49:09.844 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 03:49:09.844 # Configuration loaded
+1:M 24 Sep 2025 03:49:09.850 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 03:49:09.851 # Server initialized
+1:M 24 Sep 2025 03:49:09.852 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 03:49:09.853 * Ready to accept connections
+1:C 24 Sep 2025 05:24:28.403 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 05:24:28.404 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 05:24:28.404 # Configuration loaded
+1:M 24 Sep 2025 05:24:28.408 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 05:24:28.408 # Server initialized
+1:M 24 Sep 2025 05:24:28.409 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 05:24:28.411 * Ready to accept connections
+1:signal-handler (1758691738) Received SIGTERM scheduling shutdown...
+1:M 24 Sep 2025 05:28:58.794 # User requested shutdown...
+1:M 24 Sep 2025 05:28:58.794 * Calling fsync() on the AOF file.
+1:M 24 Sep 2025 05:28:58.795 * Saving the final RDB snapshot before exiting.
+1:M 24 Sep 2025 05:28:58.801 * DB saved on disk
+1:M 24 Sep 2025 05:28:58.801 # Redis is now ready to exit, bye bye...
+1:C 24 Sep 2025 05:29:13.155 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 05:29:13.155 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 05:29:13.156 # Configuration loaded
+1:M 24 Sep 2025 05:29:13.157 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 05:29:13.157 # Server initialized
+1:M 24 Sep 2025 05:29:13.157 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 05:29:13.158 * Ready to accept connections
+1:signal-handler (1758692097) Received SIGTERM scheduling shutdown...
+1:M 24 Sep 2025 05:34:57.871 # User requested shutdown...
+1:M 24 Sep 2025 05:34:57.871 * Calling fsync() on the AOF file.
+1:M 24 Sep 2025 05:34:57.872 * Saving the final RDB snapshot before exiting.
+1:M 24 Sep 2025 05:34:57.875 * DB saved on disk
+1:M 24 Sep 2025 05:34:57.875 # Redis is now ready to exit, bye bye...
+1:C 24 Sep 2025 05:37:42.261 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 05:37:42.262 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 05:37:42.262 # Configuration loaded
+1:M 24 Sep 2025 05:37:42.263 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 05:37:42.264 # Server initialized
+1:M 24 Sep 2025 05:37:42.264 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 05:37:42.266 * Ready to accept connections
+1:signal-handler (1758692384) Received SIGTERM scheduling shutdown...
+1:M 24 Sep 2025 05:39:44.886 # User requested shutdown...
+1:M 24 Sep 2025 05:39:44.886 * Calling fsync() on the AOF file.
+1:M 24 Sep 2025 05:39:44.887 * Saving the final RDB snapshot before exiting.
+1:M 24 Sep 2025 05:39:44.891 * DB saved on disk
+1:M 24 Sep 2025 05:39:44.891 # Redis is now ready to exit, bye bye...
+1:C 24 Sep 2025 05:40:46.362 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 05:40:46.363 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 05:40:46.363 # Configuration loaded
+1:M 24 Sep 2025 05:40:46.364 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 05:40:46.364 # Server initialized
+1:M 24 Sep 2025 05:40:46.364 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 05:40:46.364 * Ready to accept connections
+1:signal-handler (1758692901) Received SIGTERM scheduling shutdown...
+1:M 24 Sep 2025 05:48:21.802 # User requested shutdown...
+1:M 24 Sep 2025 05:48:21.802 * Calling fsync() on the AOF file.
+1:M 24 Sep 2025 05:48:21.803 * Saving the final RDB snapshot before exiting.
+1:M 24 Sep 2025 05:48:21.806 * DB saved on disk
+1:M 24 Sep 2025 05:48:21.806 # Redis is now ready to exit, bye bye...
+1:C 24 Sep 2025 12:44:31.387 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 12:44:31.387 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 12:44:31.388 # Configuration loaded
+1:M 24 Sep 2025 12:44:31.389 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 12:44:31.389 # Server initialized
+1:M 24 Sep 2025 12:44:31.389 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 12:44:31.390 * Ready to accept connections
+1:C 24 Sep 2025 12:53:09.834 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 12:53:09.835 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 12:53:09.835 # Configuration loaded
+1:M 24 Sep 2025 12:53:09.838 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 12:53:09.839 # Server initialized
+1:M 24 Sep 2025 12:53:09.839 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 12:53:09.839 * Ready to accept connections
+1:C 24 Sep 2025 13:14:08.442 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 13:14:08.442 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 13:14:08.443 # Configuration loaded
+1:M 24 Sep 2025 13:14:08.447 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 13:14:08.448 # Server initialized
+1:M 24 Sep 2025 13:14:08.448 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 13:14:08.451 * Ready to accept connections
+1:C 24 Sep 2025 13:18:02.447 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 13:18:02.447 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 13:18:02.447 # Configuration loaded
+1:M 24 Sep 2025 13:18:02.449 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 13:18:02.449 # Server initialized
+1:M 24 Sep 2025 13:18:02.449 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 13:18:02.452 * Ready to accept connections
+1:C 24 Sep 2025 14:13:56.889 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 14:13:56.916 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 14:13:56.916 # Configuration loaded
+1:M 24 Sep 2025 14:13:56.918 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 14:13:56.918 # Server initialized
+1:M 24 Sep 2025 14:13:56.919 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 14:13:56.921 * Ready to accept connections
+1:signal-handler (1758728847) Received SIGTERM scheduling shutdown...
+1:M 24 Sep 2025 15:47:28.030 # User requested shutdown...
+1:M 24 Sep 2025 15:47:28.031 * Calling fsync() on the AOF file.
+1:M 24 Sep 2025 15:47:28.032 * Saving the final RDB snapshot before exiting.
+1:M 24 Sep 2025 15:47:28.035 * DB saved on disk
+1:M 24 Sep 2025 15:47:28.035 # Redis is now ready to exit, bye bye...
+1:C 24 Sep 2025 18:34:12.270 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 18:34:12.271 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 18:34:12.271 # Configuration loaded
+1:M 24 Sep 2025 18:34:12.277 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 18:34:12.277 # Server initialized
+1:M 24 Sep 2025 18:34:12.278 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 18:34:12.283 * Ready to accept connections
+1:signal-handler (1758738992) Received SIGTERM scheduling shutdown...
+1:M 24 Sep 2025 18:36:32.203 # User requested shutdown...
+1:M 24 Sep 2025 18:36:32.204 * Calling fsync() on the AOF file.
+1:M 24 Sep 2025 18:36:32.205 * Saving the final RDB snapshot before exiting.
+1:M 24 Sep 2025 18:36:32.210 * DB saved on disk
+1:M 24 Sep 2025 18:36:32.211 # Redis is now ready to exit, bye bye...
+1:C 24 Sep 2025 18:37:39.676 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 18:37:39.677 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 18:37:39.677 # Configuration loaded
+1:M 24 Sep 2025 18:37:39.682 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 18:37:39.683 # Server initialized
+1:M 24 Sep 2025 18:37:39.684 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 18:37:39.686 * Ready to accept connections
+1:C 24 Sep 2025 18:50:39.189 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 24 Sep 2025 18:50:39.190 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 24 Sep 2025 18:50:39.191 # Configuration loaded
+1:M 24 Sep 2025 18:50:39.198 * Running mode=standalone, port=6379.
+1:M 24 Sep 2025 18:50:39.199 # Server initialized
+1:M 24 Sep 2025 18:50:39.200 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 24 Sep 2025 18:50:39.206 * Ready to accept connections
+1:signal-handler (1758765500) Received SIGTERM scheduling shutdown...
+1:M 25 Sep 2025 01:58:20.703 # User requested shutdown...
+1:M 25 Sep 2025 01:58:20.704 * Calling fsync() on the AOF file.
+1:M 25 Sep 2025 01:58:20.705 * Saving the final RDB snapshot before exiting.
+1:M 25 Sep 2025 01:58:20.708 * DB saved on disk
+1:M 25 Sep 2025 01:58:20.708 # Redis is now ready to exit, bye bye...
+1:C 26 Sep 2025 05:51:19.977 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 26 Sep 2025 05:51:19.978 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 26 Sep 2025 05:51:19.978 # Configuration loaded
+1:M 26 Sep 2025 05:51:19.982 * Running mode=standalone, port=6379.
+1:M 26 Sep 2025 05:51:19.982 # Server initialized
+1:M 26 Sep 2025 05:51:19.983 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 26 Sep 2025 05:51:19.986 * Ready to accept connections
+1:signal-handler (1758866095) Received SIGTERM scheduling shutdown...
+1:M 26 Sep 2025 05:54:55.311 # User requested shutdown...
+1:M 26 Sep 2025 05:54:55.312 * Calling fsync() on the AOF file.
+1:M 26 Sep 2025 05:54:55.313 * Saving the final RDB snapshot before exiting.
+1:M 26 Sep 2025 05:54:55.316 * DB saved on disk
+1:M 26 Sep 2025 05:54:55.316 # Redis is now ready to exit, bye bye...
+1:C 26 Sep 2025 13:37:41.484 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 26 Sep 2025 13:37:41.484 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 26 Sep 2025 13:37:41.485 # Configuration loaded
+1:M 26 Sep 2025 13:37:41.489 * Running mode=standalone, port=6379.
+1:M 26 Sep 2025 13:37:41.490 # Server initialized
+1:M 26 Sep 2025 13:37:41.490 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 26 Sep 2025 13:37:41.492 * Ready to accept connections
+1:M 26 Sep 2025 14:04:11.193 # Possible SECURITY ATTACK detected. It looks like somebody is sending POST or Host: commands to Redis. This is likely due to an attacker attempting to use Cross Protocol Scripting to compromise your Redis instance. Connection aborted.
+1:signal-handler (1758896950) Received SIGTERM scheduling shutdown...
+1:M 26 Sep 2025 14:29:10.531 # User requested shutdown...
+1:M 26 Sep 2025 14:29:10.531 * Calling fsync() on the AOF file.
+1:M 26 Sep 2025 14:29:10.532 * Saving the final RDB snapshot before exiting.
+1:M 26 Sep 2025 14:29:10.534 * DB saved on disk
+1:M 26 Sep 2025 14:29:10.535 # Redis is now ready to exit, bye bye...
+1:C 26 Sep 2025 14:36:01.151 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 26 Sep 2025 14:36:01.151 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 26 Sep 2025 14:36:01.152 # Configuration loaded
+1:M 26 Sep 2025 14:36:01.156 * Running mode=standalone, port=6379.
+1:M 26 Sep 2025 14:36:01.156 # Server initialized
+1:M 26 Sep 2025 14:36:01.157 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 26 Sep 2025 14:36:01.158 * Ready to accept connections
+1:signal-handler (1758899044) Received SIGTERM scheduling shutdown...
+1:M 26 Sep 2025 15:04:05.037 # User requested shutdown...
+1:M 26 Sep 2025 15:04:05.038 * Calling fsync() on the AOF file.
+1:M 26 Sep 2025 15:04:05.038 * Saving the final RDB snapshot before exiting.
+1:M 26 Sep 2025 15:04:05.041 * DB saved on disk
+1:M 26 Sep 2025 15:04:05.041 # Redis is now ready to exit, bye bye...
+1:C 26 Sep 2025 15:06:17.525 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 26 Sep 2025 15:06:17.525 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 26 Sep 2025 15:06:17.525 # Configuration loaded
+1:M 26 Sep 2025 15:06:17.526 * Running mode=standalone, port=6379.
+1:M 26 Sep 2025 15:06:17.526 # Server initialized
+1:M 26 Sep 2025 15:06:17.526 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 26 Sep 2025 15:06:17.527 * Ready to accept connections
+1:signal-handler (1758899257) Received SIGTERM scheduling shutdown...
+1:M 26 Sep 2025 15:07:37.527 # User requested shutdown...
+1:M 26 Sep 2025 15:07:37.528 * Calling fsync() on the AOF file.
+1:M 26 Sep 2025 15:07:37.529 * Saving the final RDB snapshot before exiting.
+1:M 26 Sep 2025 15:07:37.534 * DB saved on disk
+1:M 26 Sep 2025 15:07:37.534 # Redis is now ready to exit, bye bye...
+1:C 26 Sep 2025 15:08:34.856 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 26 Sep 2025 15:08:34.856 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 26 Sep 2025 15:08:34.857 # Configuration loaded
+1:M 26 Sep 2025 15:08:34.858 * Running mode=standalone, port=6379.
+1:M 26 Sep 2025 15:08:34.859 # Server initialized
+1:M 26 Sep 2025 15:08:34.860 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 26 Sep 2025 15:08:34.861 * Ready to accept connections
+1:signal-handler (1758899349) Received SIGTERM scheduling shutdown...
+1:M 26 Sep 2025 15:09:09.299 # User requested shutdown...
+1:M 26 Sep 2025 15:09:09.299 * Calling fsync() on the AOF file.
+1:M 26 Sep 2025 15:09:09.300 * Saving the final RDB snapshot before exiting.
+1:M 26 Sep 2025 15:09:09.305 * DB saved on disk
+1:M 26 Sep 2025 15:09:09.306 # Redis is now ready to exit, bye bye...
+1:C 26 Sep 2025 15:09:16.642 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 26 Sep 2025 15:09:16.643 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 26 Sep 2025 15:09:16.643 # Configuration loaded
+1:M 26 Sep 2025 15:09:16.645 * Running mode=standalone, port=6379.
+1:M 26 Sep 2025 15:09:16.646 # Server initialized
+1:M 26 Sep 2025 15:09:16.646 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 26 Sep 2025 15:09:16.648 * Ready to accept connections
+1:C 26 Sep 2025 15:24:13.695 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 26 Sep 2025 15:24:13.695 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 26 Sep 2025 15:24:13.696 # Configuration loaded
+1:M 26 Sep 2025 15:24:13.697 * Running mode=standalone, port=6379.
+1:M 26 Sep 2025 15:24:13.697 # Server initialized
+1:M 26 Sep 2025 15:24:13.697 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 26 Sep 2025 15:24:13.698 * Ready to accept connections
+1:signal-handler (1758900311) Received SIGTERM scheduling shutdown...
+1:M 26 Sep 2025 15:25:11.774 # User requested shutdown...
+1:M 26 Sep 2025 15:25:11.775 * Calling fsync() on the AOF file.
+1:M 26 Sep 2025 15:25:11.775 * Saving the final RDB snapshot before exiting.
+1:M 26 Sep 2025 15:25:11.781 * DB saved on disk
+1:M 26 Sep 2025 15:25:11.781 # Redis is now ready to exit, bye bye...
+1:C 26 Sep 2025 15:25:29.253 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 26 Sep 2025 15:25:29.253 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 26 Sep 2025 15:25:29.254 # Configuration loaded
+1:M 26 Sep 2025 15:25:29.257 * Running mode=standalone, port=6379.
+1:M 26 Sep 2025 15:25:29.259 # Server initialized
+1:M 26 Sep 2025 15:25:29.260 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 26 Sep 2025 15:25:29.261 * Ready to accept connections
+1:signal-handler (1758900831) Received SIGTERM scheduling shutdown...
+1:M 26 Sep 2025 15:33:51.587 # User requested shutdown...
+1:M 26 Sep 2025 15:33:51.588 * Calling fsync() on the AOF file.
+1:M 26 Sep 2025 15:33:51.588 * Saving the final RDB snapshot before exiting.
+1:M 26 Sep 2025 15:33:51.591 * DB saved on disk
+1:M 26 Sep 2025 15:33:51.591 # Redis is now ready to exit, bye bye...
+1:C 26 Sep 2025 15:34:09.867 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 26 Sep 2025 15:34:09.867 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 26 Sep 2025 15:34:09.867 # Configuration loaded
+1:M 26 Sep 2025 15:34:09.868 * Running mode=standalone, port=6379.
+1:M 26 Sep 2025 15:34:09.868 # Server initialized
+1:M 26 Sep 2025 15:34:09.869 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 26 Sep 2025 15:34:09.869 * Ready to accept connections
+1:C 21 Oct 2025 20:57:13.187 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 21 Oct 2025 20:57:13.188 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 21 Oct 2025 20:57:13.188 # Configuration loaded
+1:M 21 Oct 2025 20:57:13.193 * Running mode=standalone, port=6379.
+1:M 21 Oct 2025 20:57:13.193 # Server initialized
+1:M 21 Oct 2025 20:57:13.193 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 21 Oct 2025 20:57:13.197 * Ready to accept connections
+1:signal-handler (1761080498) Received SIGTERM scheduling shutdown...
+1:M 21 Oct 2025 21:01:38.726 # User requested shutdown...
+1:M 21 Oct 2025 21:01:38.727 * Calling fsync() on the AOF file.
+1:M 21 Oct 2025 21:01:38.727 * Saving the final RDB snapshot before exiting.
+1:M 21 Oct 2025 21:01:38.753 * DB saved on disk
+1:M 21 Oct 2025 21:01:38.754 # Redis is now ready to exit, bye bye...
+1:C 22 Oct 2025 13:07:46.157 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 22 Oct 2025 13:07:46.158 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 22 Oct 2025 13:07:46.158 # Configuration loaded
+1:M 22 Oct 2025 13:07:46.162 * Running mode=standalone, port=6379.
+1:M 22 Oct 2025 13:07:46.162 # Server initialized
+1:M 22 Oct 2025 13:07:46.162 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo madvise > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled (set to 'madvise' or 'never').
+1:M 22 Oct 2025 13:07:46.163 * Ready to accept connections

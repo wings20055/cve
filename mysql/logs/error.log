@@ -1,0 +1,1274 @@
+2025-09-16T22:17:01.312077Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-16T22:17:01.313382Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-16T22:17:01.315422Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-16T22:17:01.908686Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-16T22:17:01.909596Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-16T22:17:01.909666Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T03:51:45.246267Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T03:51:45.247625Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T03:51:45.249610Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T03:51:45.819471Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T03:51:45.820042Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T03:51:45.820128Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T03:53:24.086509Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T03:53:24.096835Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T03:53:24.103007Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T03:53:24.737612Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T03:53:24.741292Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T03:53:24.741399Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T03:54:29.018630Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T03:54:29.022916Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T03:54:29.025251Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T03:54:29.670212Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T03:54:29.670676Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T03:54:29.670711Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T04:09:30.594196Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T04:09:30.612038Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T04:09:30.613632Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T12:51:27.188284Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T12:51:27.191846Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T12:51:27.194903Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T12:51:27.724438Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T12:51:27.725149Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T12:51:27.725228Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T12:51:28.278370Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T12:51:28.279546Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T12:51:28.279615Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T12:51:29.045449Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T12:51:29.046429Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T12:51:29.046521Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T12:51:30.221747Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T12:51:30.222739Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T12:51:30.222815Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T12:51:32.189953Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T12:51:32.191012Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T12:51:32.191089Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T12:51:35.773470Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T12:51:35.774018Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T12:51:35.774075Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T12:51:42.521857Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T12:51:42.523341Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T12:51:42.523720Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T12:51:49.342310Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T12:51:49.342858Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T12:51:49.342925Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T12:51:49.896701Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T12:51:49.897274Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T12:51:49.897339Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T12:57:26.084729Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T12:57:26.085635Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T12:57:26.086531Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:02:09.775306Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:02:09.776120Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:02:09.776819Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:04:42.895992Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:04:42.896666Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:04:42.897447Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:07:18.433457Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:07:18.434412Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:07:18.435535Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:07:19.005743Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:07:19.006570Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:07:19.006648Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:11:51.278642Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:11:51.281252Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:11:51.283309Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:11:51.866808Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:11:51.867481Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:11:51.867517Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:11:52.429071Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:11:52.430311Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:11:52.430367Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:11:53.203750Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:11:53.204418Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:11:53.204461Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:11:54.371860Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:11:54.373139Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:11:54.373204Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:11:56.354287Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:11:56.355343Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:11:56.355410Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:11:59.946296Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:11:59.947448Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:11:59.947520Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:12:29.618997Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:12:29.619818Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:12:29.620709Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T13:25:38.880119Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T13:25:38.881272Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T13:25:38.882463Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T14:09:04.876422Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T14:09:04.877310Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T14:09:04.879421Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T14:09:05.486220Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T14:09:05.486829Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T14:09:05.486892Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:07:20.952799Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:07:20.953397Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:07:20.953931Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:07:21.509468Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:07:21.510081Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:07:21.510138Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:17:21.858583Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:17:21.865342Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:17:21.865539Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:17:22.847220Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:17:22.848386Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:17:22.848479Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:17:23.699535Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:17:23.700322Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:17:23.700379Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:17:24.657193Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:17:24.657957Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:17:24.657996Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:17:26.062380Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:17:26.063018Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:17:26.063057Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:17:28.268625Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:17:28.269470Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:17:28.269557Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:17:31.862542Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:17:31.863141Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:17:31.863247Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:17:38.647062Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:17:38.647459Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:17:38.647505Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:17:51.835383Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:17:51.836026Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:17:51.836055Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:20:50.241453Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:20:50.242109Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:20:50.242141Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:27:29.746534Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:27:29.747169Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql is unusable. You can remove all files that the server added to it.
+2025-09-19T18:27:29.749902Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:27:29.749993Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:30:05.213778Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:30:05.214437Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:30:05.214634Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:30:05.748392Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:30:05.749337Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:30:05.749404Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:30:06.316596Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:30:06.317299Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:30:06.317384Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:30:07.119009Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:30:07.120078Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:30:07.120138Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:30:08.316475Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:30:08.317573Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:30:08.317660Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:30:10.287942Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:30:10.288895Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:30:10.288960Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:30:13.909555Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:30:13.910370Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:30:13.910431Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:30:20.711029Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:30:20.711912Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:30:20.711979Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:30:33.880024Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:30:33.880763Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:30:33.880839Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:30:59.857207Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:30:59.858110Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:30:59.858251Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:31:51.443915Z 0 [ERROR] [MY-000077] [Server] /usr/sbin/mysqld: Error while setting value 'STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' to 'sql_mode'.
+2025-09-19T18:31:51.444957Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:31:51.445020Z 0 [Note] [MY-010120] [Server] Binlog end
+2025-09-19T18:40:02.503837Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:40:02.503853Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:40:02.503886Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:40:02.504824Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:40:02.509192Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:40:02.509413Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:40:02.535794Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:40:02.542370Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:40:02.926515Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:40:03.228985Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:40:03.229340Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:40:03.238291Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:40:03.238504Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:40:04.823388Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:40:05.392097Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:40:05.392104Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:40:05.392123Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:40:05.392160Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:40:05.392907Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:40:05.392919Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:40:05.398361Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:40:05.399416Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:40:05.618048Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:40:05.835650Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:40:05.835875Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:40:05.842411Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:40:05.842589Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:40:07.420890Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:40:08.012846Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:40:08.012853Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:40:08.012873Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:40:08.012900Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:40:08.013618Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:40:08.013629Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:40:08.018948Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:40:08.019969Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:40:08.222355Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:40:08.405520Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:40:08.405734Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:40:08.413735Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:40:08.413957Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:40:09.985551Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:40:10.790371Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:40:10.790378Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:40:10.790397Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:40:10.790424Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:40:10.791101Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:40:10.791112Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:40:10.796589Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:40:10.798019Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:40:11.021975Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:40:11.205213Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:40:11.205402Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:40:11.213027Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:40:11.213227Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:40:12.795854Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:40:14.012556Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:40:14.012563Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:40:14.012581Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:40:14.012608Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:40:14.013279Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:40:14.013291Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:40:14.018350Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:40:14.019830Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:40:14.227523Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:40:14.411641Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:40:14.411831Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:40:14.419182Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:40:14.419353Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:40:15.996907Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:40:18.011380Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:40:18.011387Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:40:18.011406Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:40:18.011435Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:40:18.012135Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:40:18.012146Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:40:18.016982Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:40:18.018017Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:40:18.233450Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:40:18.429169Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:40:18.429444Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:40:18.440026Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:40:18.440183Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:40:20.016561Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:40:23.660896Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:40:23.660903Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:40:23.660922Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:40:23.660951Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:40:23.661621Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:40:23.661632Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:40:23.667877Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:40:23.669559Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:40:23.882445Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:40:24.101362Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:40:24.101629Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:40:24.108475Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:40:24.108689Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:40:25.692818Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:40:32.529351Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:40:32.529355Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:40:32.529375Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:40:32.529407Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:40:32.530119Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:40:32.530131Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:40:32.536015Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:40:32.537153Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:40:32.750831Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:40:32.948957Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:40:32.949154Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:40:32.959138Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:40:32.959381Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:40:34.538224Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:40:47.752480Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:40:47.752487Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:40:47.752517Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:40:47.752544Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:40:47.753345Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:40:47.753360Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:40:47.758464Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:40:47.759682Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:40:47.966682Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:40:48.168257Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:40:48.168503Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:40:48.176037Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:40:48.176262Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:40:49.747768Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:41:15.750537Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:41:15.750544Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:41:15.750563Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:41:15.750591Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:41:15.751367Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:41:15.751380Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:41:15.756887Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:41:15.758137Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:41:15.963537Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:41:16.167221Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:41:16.167623Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:41:16.175091Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:41:16.175344Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:41:17.761205Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:42:09.375701Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:42:09.375708Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:42:09.375726Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:42:09.375753Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:42:09.376467Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:42:09.376479Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:42:09.381214Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:42:09.382266Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:42:09.585638Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:42:09.786376Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:42:09.786675Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:42:09.797644Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:42:09.798028Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:42:11.389650Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:42:33.108196Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:42:33.108203Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:42:33.108222Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:42:33.108251Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:42:33.108906Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:42:33.108916Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:42:33.113848Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:42:33.114907Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:42:33.335356Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:42:33.537218Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:42:33.537395Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:42:33.545062Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:42:33.545285Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:42:35.127615Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T18:42:35.676833Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T18:42:35.676840Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T18:42:35.676859Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T18:42:35.676888Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T18:42:35.677584Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T18:42:35.677594Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T18:42:35.682865Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T18:42:35.683960Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T18:42:35.894976Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T18:42:36.089681Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T18:42:36.089985Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T18:42:36.098233Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T18:42:36.098430Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T18:42:37.682243Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T20:45:01.476296Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T20:45:01.476309Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T20:45:01.476332Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T20:45:01.477217Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T20:45:01.481755Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T20:45:01.481909Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T20:45:01.510868Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T20:45:01.518375Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T20:45:01.951477Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T20:45:02.275579Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T20:45:02.276499Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T20:45:02.290259Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T20:45:02.290579Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T20:49:50.556411Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T20:49:50.556433Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T20:49:50.556473Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T20:49:50.557693Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T20:49:50.563750Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T20:49:50.564001Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T20:49:50.596800Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T20:49:50.606082Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T20:49:51.004535Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T20:49:51.292356Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T20:49:51.292567Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T20:49:51.304394Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T20:49:51.304740Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T20:55:41.772081Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T20:55:41.772093Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T20:55:41.772114Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T20:55:41.772985Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T20:55:41.777139Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T20:55:41.777281Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T20:55:41.804743Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T20:55:41.812482Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T20:55:42.157379Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T20:55:42.432088Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T20:55:42.432347Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T20:55:42.440643Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T20:55:42.440808Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T20:55:44.028086Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T20:55:44.618539Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T20:55:44.618545Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T20:55:44.618589Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T20:55:44.618640Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T20:55:44.619707Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T20:55:44.619725Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T20:55:44.626298Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T20:55:44.627448Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T20:55:44.837441Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T20:55:45.029664Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T20:55:45.029919Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T20:55:45.036510Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T20:55:45.036680Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T20:55:46.618391Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T20:55:47.207848Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T20:55:47.207857Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T20:55:47.207882Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T20:55:47.207923Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T20:55:47.208834Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T20:55:47.208853Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T20:55:47.215153Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T20:55:47.217114Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T20:55:47.403629Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-19T20:55:47.598037Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-19T20:55:47.598324Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-19T20:55:47.607495Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-19T20:55:47.607678Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-19T20:55:49.175454Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-19T20:55:50.033662Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-19T20:55:50.033672Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-19T20:55:50.033698Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-19T20:55:50.033733Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-19T20:55:50.034508Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-19T20:55:50.034522Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-19T20:55:50.039603Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-19T20:55:50.040914Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-19T20:55:50.289812Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T03:49:10.393663Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T03:49:10.393685Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T03:49:10.393715Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T03:49:10.394915Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T03:49:10.400597Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T03:49:10.400762Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T03:49:10.432831Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T03:49:10.442255Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T03:49:11.060639Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T03:49:11.260524Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-09-24T03:49:11.291246Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-09-24T05:24:28.855411Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:24:28.855422Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:24:28.855441Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:24:28.856470Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:24:28.861224Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:24:28.861441Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:24:28.891754Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:24:28.900555Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:24:31.408679Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:24:31.804448Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-09-24T05:24:31.824750Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-09-24T05:24:32.057384Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:24:32.057758Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:24:32.074376Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:24:32.074833Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:24:33.789916Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:24:34.724934Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:24:34.724941Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:24:34.724961Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:24:34.724992Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:24:34.725667Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:24:34.725680Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:24:34.731317Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:24:34.732687Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:24:36.066776Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:24:36.278788Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:24:36.278990Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:24:36.288295Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:24:36.288496Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:24:37.859803Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:24:38.438707Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:24:38.438715Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:24:38.438749Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:24:38.438784Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:24:38.439467Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:24:38.439479Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:24:38.444047Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:24:38.445245Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:24:38.646754Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:24:38.851804Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:24:38.852074Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:24:38.862619Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:24:38.862849Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:24:40.444518Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:24:41.256190Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:24:41.256197Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:24:41.256217Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:24:41.256247Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:24:41.256954Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:24:41.256967Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:24:41.262015Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:24:41.263165Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:24:41.462019Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:24:41.635295Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:24:41.635490Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:24:41.644900Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:24:41.645113Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:24:43.239612Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:24:44.427032Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:24:44.427051Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:24:44.427074Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:24:44.427111Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:24:44.427785Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:24:44.427796Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:24:44.433215Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:24:44.434290Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:24:44.641204Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:24:44.848661Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:24:44.848901Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:24:44.857332Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:24:44.857545Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:24:46.440169Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:24:48.461931Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:24:48.461939Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:24:48.461958Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:24:48.461987Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:24:48.462719Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:24:48.462733Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:24:48.467281Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:24:48.468388Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:24:48.666720Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:24:48.860809Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:24:48.861192Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:24:48.869183Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:24:48.869347Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:24:50.452828Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:24:54.095337Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:24:54.095344Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:24:54.095363Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:24:54.095392Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:24:54.096107Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:24:54.096119Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:24:54.101484Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:24:54.102606Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:24:54.299398Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:24:54.475844Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:24:54.476023Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:24:54.481601Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:24:54.481791Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:24:56.060337Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:25:02.861532Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:25:02.861540Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:25:02.861559Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:25:02.861591Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:25:02.862279Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:25:02.862289Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:25:02.867239Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:25:02.868313Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:25:03.068422Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:25:03.245747Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:25:03.246097Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:25:03.254045Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:25:03.254244Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:25:04.832655Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:25:18.063008Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:25:18.063018Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:25:18.063038Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:25:18.063068Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:25:18.063967Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:25:18.063981Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:25:18.068720Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:25:18.069766Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:25:18.260871Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:25:18.450036Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:25:18.450261Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:25:18.458993Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:25:18.459205Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:25:20.034805Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:25:46.052670Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:25:46.052678Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:25:46.052698Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:25:46.052751Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:25:46.053419Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:25:46.053432Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:25:46.058331Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:25:46.059529Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:25:46.243312Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:25:46.434246Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:25:46.434484Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:25:46.443464Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:25:46.443713Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:25:48.012223Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:26:39.636797Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:26:39.636804Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:26:39.636823Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:26:39.636854Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:26:39.637550Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:26:39.637564Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:26:39.643133Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:26:39.644357Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:26:39.832422Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:26:40.004217Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:26:40.004558Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:26:40.013496Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:26:40.013763Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:26:41.586322Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:27:41.979963Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:27:41.979970Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:27:41.979989Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:27:41.980016Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:27:41.980739Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:27:41.980750Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:27:41.986030Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:27:41.987099Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:27:42.176053Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:27:42.377842Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:27:42.378146Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:27:42.386233Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:27:42.386557Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:27:43.963853Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:28:44.357783Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:28:44.357791Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:28:44.357810Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:28:44.357837Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:28:44.358518Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:28:44.358529Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:28:44.364191Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:28:44.365288Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:28:44.559420Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:28:44.745106Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:28:44.745355Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:28:44.754457Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:28:44.754709Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:28:46.339083Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:29:13.157527Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:29:13.157534Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:29:13.157553Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:29:13.157581Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:29:13.157677Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:29:13.157844Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) initializing of server in progress as process 15
+2025-09-24T05:29:13.168138Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:29:13.169695Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:29:13.648427Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:29:15.236131Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:29:15.236387Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+2025-09-24T05:29:15.236606Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:29:17.299463Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:29:17.846372Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:29:17.846379Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:29:17.846399Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:29:17.846431Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:29:17.847203Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:29:17.847216Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:29:17.852580Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:29:17.853786Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:29:18.054199Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:29:18.108156Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:29:18.108346Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:18.111697Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:18.111846Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:18.112040Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:18.112199Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:18.112404Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:18.112593Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:18.152987Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:18.220889Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:18.225603Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:29:18.225755Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:29:18.230009Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:18.230350Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:29:18.230526Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:29:18.230745Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:29:18.230942Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:29:19.691421Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:29:20.284414Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:29:20.284422Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:29:20.284442Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:29:20.284471Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:29:20.285206Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:29:20.285218Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:29:20.291143Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:29:20.292189Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:29:20.474553Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:29:20.533863Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:29:20.537195Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:20.537426Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:20.537780Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:20.538077Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:20.538298Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:20.538627Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:20.538831Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:20.565187Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:20.637148Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:20.644987Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:29:20.645151Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:29:20.650308Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:20.650640Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:29:20.650789Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:29:20.651040Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:29:20.651251Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:29:22.225184Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:29:23.043920Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:29:23.043927Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:29:23.043947Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:29:23.043977Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:29:23.044686Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:29:23.044697Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:29:23.049912Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:29:23.051075Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:29:23.240444Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:29:23.320291Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:29:23.320522Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:23.320667Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:23.320841Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:23.321067Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:23.321236Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:23.321393Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:23.321554Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:23.364311Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:23.444569Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:23.451191Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:29:23.451357Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:29:23.459696Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:23.460108Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:29:23.460237Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:29:23.460476Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:29:23.460725Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:29:25.047953Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:29:26.263937Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:29:26.263945Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:29:26.263964Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:29:26.263990Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:29:26.264786Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:29:26.264797Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:29:26.270415Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:29:26.271535Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:29:26.456426Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:29:26.518185Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:29:26.518400Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:26.518562Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:26.518688Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:26.518858Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:26.518959Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:26.519087Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:26.519251Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:26.548511Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:26.622370Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:26.628352Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:29:26.628490Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:29:26.636370Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:26.636775Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:29:26.636876Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:29:26.637087Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:29:26.637237Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:29:28.214366Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:29:30.218479Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:29:30.218485Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:29:30.218504Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:29:30.218531Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:29:30.219320Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:29:30.219330Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:29:30.224741Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:29:30.225766Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:29:30.430434Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:29:30.488527Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:29:30.488717Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:30.488860Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:30.489030Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:30.489298Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:30.489413Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:30.489520Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:30.489617Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:30.520360Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:30.596628Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:30.602788Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:29:30.602932Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:29:30.610661Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:30.610859Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:29:30.610999Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:29:30.611153Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:29:30.611267Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:29:32.191877Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:29:35.833809Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:29:35.833817Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:29:35.833839Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:29:35.833868Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:29:35.834737Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:29:35.834755Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:29:35.839392Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:29:35.840686Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:29:36.048670Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:29:36.103835Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:29:36.104043Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:36.104258Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:36.104474Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:36.104669Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:36.104819Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:36.104973Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:36.105108Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:36.134838Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:36.206202Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:36.212296Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:29:36.212490Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:29:36.219261Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:36.219470Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:29:36.219661Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:29:36.219820Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:29:36.219955Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:29:37.798219Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:29:44.607902Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:29:44.607909Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:29:44.607929Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:29:44.607958Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:29:44.608646Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:29:44.608657Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:29:44.614564Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:29:44.616214Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:29:44.806461Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:29:44.869151Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:29:44.869474Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:44.869725Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:44.869909Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:44.870102Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:44.870249Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:44.870368Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:44.870481Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:44.907452Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:44.980572Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:29:44.986931Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:29:44.987074Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:29:44.994343Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:29:44.994528Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:29:44.994818Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:29:44.994954Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:29:44.995077Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:29:46.570404Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:29:59.795177Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:29:59.795184Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:29:59.795204Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:29:59.795232Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:29:59.796054Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:29:59.796065Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:29:59.801587Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:29:59.802645Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:29:59.986584Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:30:00.052581Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:30:00.052917Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:00.053166Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:00.053285Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:00.053469Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:00.053576Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:00.053707Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:00.053810Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:00.090185Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:30:00.160470Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:30:00.166306Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:30:00.166455Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:30:00.174473Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:00.174780Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:30:00.174898Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:30:00.175231Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:30:00.175429Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:30:01.758034Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:30:27.936813Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:30:27.936821Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:30:27.936841Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:30:27.936871Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:30:27.937545Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:30:27.937556Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:30:27.943107Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:30:27.944240Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:30:28.135154Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:30:28.192834Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:30:28.193039Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:28.193230Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:28.193337Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:28.193471Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:28.193575Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:28.193700Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:28.193817Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:28.221412Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:30:28.291724Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:30:28.298433Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:30:28.298596Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:30:28.305529Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:30:28.305790Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:30:28.305957Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:30:28.306259Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:30:28.306458Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:30:29.891390Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:31:21.513853Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:31:21.513863Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:31:21.513892Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:31:21.513939Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:31:21.514961Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:31:21.514977Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:31:21.521805Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:31:21.522978Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:31:21.735279Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:31:21.797902Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:31:21.798061Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:31:21.798201Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:31:21.798358Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:31:21.798502Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:31:21.802559Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:31:21.802814Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:31:21.803043Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:31:21.838666Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:31:21.919959Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:31:21.925820Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:31:21.926034Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:31:21.931468Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:31:21.931719Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:31:21.931811Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:31:21.931978Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:31:21.932128Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:31:23.511779Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:32:23.905510Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:32:23.905517Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:32:23.905536Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:32:23.905567Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:32:23.906276Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:32:23.906289Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:32:23.912920Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:32:23.914088Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:32:24.120472Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:32:24.181152Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:32:24.181318Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:32:24.181469Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:32:24.181631Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:32:24.181784Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:32:24.181904Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:32:24.182059Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:32:24.182166Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:32:24.218988Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:32:24.294104Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:32:24.300047Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:32:24.300217Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:32:24.308559Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:32:24.308960Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:32:24.309116Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:32:24.309580Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:32:24.309764Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:32:25.886186Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:33:26.291150Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:33:26.291157Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:33:26.291178Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:33:26.291207Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:33:26.291885Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:33:26.291897Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:33:26.296727Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:33:26.297986Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:33:26.510150Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:33:26.572650Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:33:26.572820Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:33:26.572963Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:33:26.573127Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:33:26.573280Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:33:26.573393Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:33:26.573503Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:33:26.573608Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:33:26.602492Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:33:26.680466Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:33:26.686557Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:33:26.686754Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:33:26.695370Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:33:26.695667Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:33:26.695770Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:33:26.695992Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:33:26.696284Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:33:28.281486Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:34:28.700539Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:34:28.700546Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:34:28.700565Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:34:28.700593Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:34:28.701307Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:34:28.701319Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:34:28.706455Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:34:28.707483Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:34:28.907862Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:34:28.966313Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:34:28.966492Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:34:28.966639Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:34:28.966761Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:34:28.966939Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:34:28.967060Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:34:28.967165Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:34:28.967260Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:34:28.997511Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:34:29.074509Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:34:29.080863Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:34:29.081001Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:34:29.087301Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:34:29.087482Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:34:29.087581Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:34:29.087719Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:34:29.087832Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:34:30.666620Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:37:42.279024Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:37:42.279031Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:37:42.279049Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:37:42.279075Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:37:42.279139Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:37:42.279152Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) initializing of server in progress as process 15
+2025-09-24T05:37:42.289071Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:37:42.290453Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:37:42.761803Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-24T05:37:44.139302Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:37:44.139564Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+2025-09-24T05:37:44.139667Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:37:46.421108Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:37:46.977787Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:37:46.977795Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:37:46.977814Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:37:46.977846Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:37:46.978581Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:37:46.978595Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:37:46.984174Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:37:46.985279Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:37:47.213255Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:37:47.282352Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:37:47.282505Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:47.282720Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:47.282823Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:47.282951Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:47.283081Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:47.283206Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:47.283312Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:47.352395Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:37:47.424654Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:37:47.431097Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:37:47.431300Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:37:47.436755Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:47.437184Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:37:47.437308Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:37:47.437528Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:37:47.437682Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:37:48.857857Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:37:49.457526Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:37:49.457533Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:37:49.457553Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:37:49.457580Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:37:49.458261Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:37:49.458271Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:37:49.463779Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:37:49.464816Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:37:49.669094Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:37:49.739706Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:37:49.739899Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:49.740068Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:49.740253Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:49.740413Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:49.740527Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:49.740650Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:49.740757Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:49.771940Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:37:49.850259Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:37:49.856509Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:37:49.856659Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:37:49.865363Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:49.865723Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:37:49.865862Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:37:49.866097Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:37:49.866356Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:37:51.450063Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:37:52.257838Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:37:52.257847Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:37:52.257872Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:37:52.257911Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:37:52.258638Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:37:52.258649Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:37:52.263930Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:37:52.264922Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:37:52.471009Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:37:52.552810Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:37:52.553032Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:52.553183Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:52.553308Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:52.553587Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:52.553675Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:52.553749Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:52.553851Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:52.601333Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:37:52.680271Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:37:52.687903Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:37:52.688122Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:37:52.697139Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:52.697437Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:37:52.697563Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:37:52.697861Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:37:52.698109Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:37:54.278630Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:37:55.518247Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:37:55.518254Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:37:55.518273Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:37:55.518302Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:37:55.519014Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:37:55.519024Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:37:55.524512Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:37:55.526118Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:37:55.735185Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:37:55.804761Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:37:55.804949Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:55.805103Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:55.805217Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:55.805388Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:55.805624Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:55.805742Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:55.805860Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:55.847841Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:37:55.920841Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:37:55.928849Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:37:55.929021Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:37:55.933693Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:55.933895Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:37:55.933998Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:37:55.934128Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:37:55.934266Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:37:57.512963Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:37:59.541139Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:37:59.541146Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:37:59.541166Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:37:59.541195Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:37:59.542031Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:37:59.542042Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:37:59.547188Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:37:59.548389Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:37:59.760982Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:37:59.827469Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:37:59.827668Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:59.827810Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:59.827941Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:59.828095Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:59.828275Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:59.828385Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:59.828469Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:59.857894Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:37:59.941013Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:37:59.946984Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:37:59.947134Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:37:59.955947Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:37:59.956145Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:37:59.956229Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:37:59.956361Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:37:59.956464Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:38:01.540310Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:38:05.171708Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:38:05.171716Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:38:05.171734Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:38:05.171763Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:38:05.172449Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:38:05.172460Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:38:05.178024Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:38:05.179089Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:38:05.380967Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:38:05.453117Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:38:05.453273Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:05.453419Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:05.453540Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:05.453675Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:05.453763Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:05.453886Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:05.453981Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:05.487515Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:38:05.557914Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:38:05.563151Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:38:05.563308Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:38:05.568025Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:05.568249Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:38:05.568306Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:38:05.568419Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:38:05.568678Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:38:07.147018Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:38:13.950366Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:38:13.950373Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:38:13.950392Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:38:13.950425Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:38:13.951106Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:38:13.951116Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:38:13.957697Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:38:13.958898Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:38:14.167321Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:38:14.225842Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:38:14.226007Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:14.226127Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:14.226255Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:14.226436Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:14.226563Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:14.226700Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:14.226854Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:14.266553Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:38:14.288079Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:38:14.295250Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:38:14.295379Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:38:14.299078Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:14.299281Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:38:14.299367Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:38:14.299508Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:38:14.299592Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:38:15.857694Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:38:29.052961Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:38:29.052968Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:38:29.053008Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:38:29.053039Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:38:29.053742Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:38:29.053756Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:38:29.059374Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:38:29.061174Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:38:29.267997Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:38:29.337579Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:38:29.337779Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:29.337961Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:29.338093Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:29.338276Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:29.338391Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:29.338514Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:29.338623Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:29.372480Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:38:29.442016Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:38:29.446534Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:38:29.446650Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:38:29.451043Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:29.451286Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:38:29.451349Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:38:29.451460Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:38:29.451555Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:38:31.024115Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).
+2025-09-24T05:38:57.044345Z 0 [Warning] [MY-011070] [Server] 'binlog_format' is deprecated and will be removed in a future release.
+2025-09-24T05:38:57.044354Z 0 [Warning] [MY-011068] [Server] The syntax 'expire-logs-days' is deprecated and will be removed in a future release. Please use binlog_expire_logs_seconds instead.
+2025-09-24T05:38:57.044377Z 0 [Warning] [MY-011070] [Server] 'Disabling symbolic links using --skip-symbolic-links (or equivalent) is the default. Consider not using this option as it' is deprecated and will be removed in a future release.
+2025-09-24T05:38:57.044415Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-09-24T05:38:57.045320Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-24T05:38:57.045343Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.43-0ubuntu0.22.04.2) starting as process 1
+2025-09-24T05:38:57.050382Z 0 [Warning] [MY-013907] [InnoDB] Deprecated configuration parameters innodb_log_file_size and/or innodb_log_files_in_group have been used to compute innodb_redo_log_capacity=536870912. Please use innodb_redo_log_capacity instead.
+2025-09-24T05:38:57.051534Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-24T05:38:57.248535Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+mysqld: Table 'mysql.plugin' doesn't exist
+2025-09-24T05:38:57.319961Z 0 [ERROR] [MY-010735] [Server] Could not open the mysql.plugin table. Please perform the MySQL upgrade procedure.
+2025-09-24T05:38:57.320313Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:57.320525Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:57.320733Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:57.320967Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:57.321080Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:57.321199Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:57.321311Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:57.366836Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:38:57.437053Z 0 [Warning] [MY-010015] [Repl] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2025-09-24T05:38:57.442587Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-24T05:38:57.442793Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-24T05:38:57.451238Z 0 [Warning] [MY-010441] [Server] Failed to open optimizer cost constant tables
+2025-09-24T05:38:57.451615Z 0 [ERROR] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-001146 - Table 'mysql.component' doesn't exist
+2025-09-24T05:38:57.451747Z 0 [Warning] [MY-013129] [Server] A message intended for a client cannot be sent there as no client-session is attached. Therefore, we're sending the information to the error-log instead: MY-003543 - The mysql.component table is missing or has an incorrect definition.
+2025-09-24T05:38:57.452051Z 0 [ERROR] [MY-000067] [Server] unknown variable 'myisam_repair_threads=1'.
+2025-09-24T05:38:57.452276Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-09-24T05:38:59.028604Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.43-0ubuntu0.22.04.2)  (Ubuntu).

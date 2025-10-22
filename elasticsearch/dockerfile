@@ -1,0 +1,63 @@
+FROM ubuntu:22.04
+
+# Prevent interactive prompts during package installation
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Set environment variables for CMS search
+ENV discovery.type=single-node
+ENV xpack.security.enabled=false
+ENV xpack.security.enrollment.enabled=false
+ENV xpack.security.http.ssl.enabled=false
+ENV xpack.security.transport.ssl.enabled=false
+
+# Optimize for CMS content indexing
+ENV ES_JAVA_OPTS="-Xms1g -Xmx1g"
+ENV cluster.name=cms-cluster
+ENV node.name=cms-node-1
+ENV ELASTICSEARCH_VERSION=8.11.0
+
+# Install Java and dependencies
+RUN apt-get update && \
+    apt-get install -y \
+        openjdk-11-jre-headless \
+        curl \
+        wget \
+        gnupg \
+        ca-certificates \
+        apt-transport-https \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/*
+
+# Create elasticsearch user
+RUN groupadd -g 1000 elasticsearch && \
+    useradd -u 1000 -g elasticsearch -G 0 -d /usr/share/elasticsearch elasticsearch
+
+# Download and install Elasticsearch
+RUN cd /tmp && \
+    wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-${ELASTICSEARCH_VERSION}-linux-x86_64.tar.gz && \
+    tar -xzf elasticsearch-${ELASTICSEARCH_VERSION}-linux-x86_64.tar.gz && \
+    mv elasticsearch-${ELASTICSEARCH_VERSION} /usr/share/elasticsearch && \
+    rm elasticsearch-${ELASTICSEARCH_VERSION}-linux-x86_64.tar.gz
+
+# Create necessary directories
+RUN mkdir -p /usr/share/elasticsearch/{data,logs,config,mappings} && \
+    chown -R elasticsearch:elasticsearch /usr/share/elasticsearch
+
+# Install analysis plugins for better text search
+USER elasticsearch
+WORKDIR /usr/share/elasticsearch
+RUN bin/elasticsearch-plugin install analysis-icu
+RUN bin/elasticsearch-plugin install analysis-phonetic
+
+# Copy CMS optimized elasticsearch configuration
+COPY elasticsearch.yml /usr/share/elasticsearch/config/
+COPY cms-mappings/ /usr/share/elasticsearch/mappings/
+
+# Switch back to elasticsearch user
+USER elasticsearch
+
+# Expose Elasticsearch ports
+EXPOSE 9200 9300
+
+# Set the entrypoint
+CMD ["/usr/share/elasticsearch/bin/elasticsearch"]

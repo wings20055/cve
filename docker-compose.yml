@@ -1,0 +1,158 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: cms_mysql
+    restart: unless-stopped
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./mysql/init:/docker-entrypoint-initdb.d
+    environment:
+      MYSQL_ROOT_PASSWORD: cms_root_2024
+      MYSQL_DATABASE: cms_db
+      MYSQL_USER: cms_user
+      MYSQL_PASSWORD: cms_secure_pass
+    networks:
+      - cms_network
+    command: --default-authentication-plugin=caching_sha2_password
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-pcms_root_2024"]
+      timeout: 20s
+      retries: 10
+      interval: 10s
+      start_period: 60s
+
+  redis:
+    build:
+      context: ./redis
+      dockerfile: Dockerfile
+    container_name: cms_redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+      - ./redis/logs:/var/log/redis
+    networks:
+      - cms_network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      timeout: 5s
+      retries: 3
+      interval: 5s
+      start_period: 10s
+
+  flycms:
+    build:
+      context: ./flycms
+      dockerfile: Dockerfile
+    container_name: cms_flycms
+    restart: unless-stopped
+    volumes:
+      - cms_uploads:/var/www/html/public/uploads
+      - cms_cache:/var/www/html/storage/cache
+      - cms_logs:/var/www/html/storage/logs
+    environment:
+      - APP_ENV=production
+      - APP_DEBUG=false
+      - DB_HOST=cms_mysql
+      - DB_DATABASE=cms_db
+      - DB_USERNAME=cms_user
+      - DB_PASSWORD=cms_secure_pass
+      - REDIS_HOST=cms_redis
+      - ELASTICSEARCH_HOST=cms_elasticsearch
+    networks:
+      - cms_network
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "php -v && nc -z localhost 9000 || exit 1"]
+      timeout: 15s
+      retries: 5
+      interval: 30s
+      start_period: 60s
+
+  nginx:
+    build:
+      context: ./nginx
+      dockerfile: Dockerfile
+    container_name: cms_nginx
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+      - "8443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/snippets:/etc/nginx/snippets:ro
+      - ./nginx/sites-available:/etc/nginx/sites-available:ro
+      - ./nginx/logs:/var/log/nginx
+      - ./nginx/ssl:/etc/nginx/ssl:ro
+      - cms_uploads:/var/www/html/uploads
+      - cms_cache:/var/www/html/cache
+      - cms_media:/var/www/html/media
+    networks:
+      - cms_network
+    depends_on:
+      flycms:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/health"]
+      timeout: 10s
+      retries: 3
+      interval: 30s
+
+  elasticsearch:
+    build:
+      context: ./elasticsearch
+      dockerfile: Dockerfile
+    container_name: cms_elasticsearch
+    restart: unless-stopped
+    ports:
+      - "9200:9200"
+      - "9300:9300"
+    volumes:
+      - elasticsearch_data:/usr/share/elasticsearch/data
+      - ./elasticsearch/logs:/usr/share/elasticsearch/logs
+    environment:
+      - "ES_JAVA_OPTS=-Xms256m -Xmx256m"
+      - cluster.name=cms-cluster
+      - node.name=cms-node-1
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+    networks:
+      - cms_network
+    profiles:
+      - search
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:9200/_cluster/health || exit 1"]
+      timeout: 30s
+      retries: 10
+      interval: 15s
+      start_period: 180s
+
+volumes:
+  mysql_data:
+    driver: local
+  elasticsearch_data:
+    driver: local
+  redis_data:
+    driver: local
+  cms_uploads:
+    driver: local
+  cms_cache:
+    driver: local
+  cms_media:
+    driver: local
+  cms_logs:
+    driver: local
+
+networks:
+  cms_network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.0.0/16
